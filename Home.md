@@ -7,6 +7,8 @@ TP7 => Fichier fractions : [fractions.py](https://github.com/Breit-Lucas/Dev2_Fr
 TP9 => Fichier tests unitaires : [main.py](https://github.com/Breit-Lucas/Dev2_Fractions_TP_7_9/blob/main/main.py)
     => Vidéo : https://youtu.be/tWwP6zfMrg8
 
+Exce: => [Excel](https://github.com/Breit-Lucas/Dev2_Fractions_TP_7_9/blob/main/test_tp9.xlsx)
+
 
 
 Breitenstein Lucas
